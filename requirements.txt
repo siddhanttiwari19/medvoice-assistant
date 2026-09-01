@@ -1,0 +1,7 @@
+streamlit>=1.40.0
+langchain-openrouter
+langchain-core
+python-dotenv
+requests
+edge-tts
+faster-whisper
