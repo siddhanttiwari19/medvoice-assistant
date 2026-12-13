@@ -7,6 +7,8 @@ MedVoice combines **Large Language Models, live medical information retrieval, s
 > ⚠️ **Disclaimer:** MedVoice provides educational information only. It is not a substitute for professional medical advice, diagnosis, or treatment.
 
 ---
+<img width="2508" height="1264" alt="image" src="https://github.com/user-attachments/assets/3b74a9ec-393e-41ac-a020-a0787b81f6ed" />
+
 
 ## ✨ Features
 
